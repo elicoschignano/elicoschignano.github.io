@@ -143,7 +143,7 @@ Commissioned by the Federal Ministry for Economic Affairs and Energy (BMWE) ·
 <h3>Study on the Payment Attitudes of Consumers in the Euro Area (SPACE)</h3>
 
 <div class="policy-meta">
-<span class="policy-period">2022–2023</span> · European Central Bank (ECB) ·
+<span class="policy-period">2022</span> · European Central Bank (ECB) ·
 <a href="https://www.ecb.europa.eu/stats/ecb_surveys/space/html/ecb.spacereport202212~783ffdf46e.en.html" target="_blank" rel="noopener noreferrer">ECB SPACE report</a>
 </div>
 
