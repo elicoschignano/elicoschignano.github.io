@@ -9,9 +9,7 @@ profile:
   image: profile.jpeg
   image_circular: false
   more_info: >
-    RWI – Leibniz Institute for Economic Research
-    Zinnowitzer Str. 1
-    10115 Berlin, Germany
+    
 
 selected_papers: false
 social: true
