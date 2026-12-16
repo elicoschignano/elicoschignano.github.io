@@ -8,10 +8,10 @@ profile:
   align: right
   image: profile.jpeg
   image_circular: false
-  more_info: >
-    &lt;p&gt;RWI – Leibniz Institute for Economic Research&lt;/p&gt;
-    &lt;p&gt;Zinnowitzer Str. 1&lt;/p&gt;
-    &lt;p&gt;10115 Berlin, Germany&lt;/p&gt;
+ more_info: >
+  <p><a href="https://www.rwi-essen.de/rwi/organisation/buero-berlin">RWI – Leibniz Institute for Economic Research</a></p>
+  <p>Zinnowitzer Str. 1</p>
+  <p>10115 Berlin, Germany</p>
 
 selected_papers: false
 social: true
