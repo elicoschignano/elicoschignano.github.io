@@ -23,7 +23,7 @@ latest_posts:
   enabled: false
 ---
 
-I am a PhD student in Economics at **RWI – Leibniz Institute for Economic Research**. My research lies at the intersection of labor and public economics, with an occasional focus on gender.
+I am a PhD student in Economics at **[RWI – Leibniz Institute for Economic Research](https://www.rwi-essen.de/rwi/organisation/buero-berlin)**. My research lies at the intersection of labor and public economics, with an occasional focus on gender.
 
 In Fall 2026, I am a visiting PhD student at **Boston University**, hosted by Johannes Schmieder.
 
